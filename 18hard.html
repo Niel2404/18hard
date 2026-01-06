@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Animations</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .animated-box {
+            width: 150px;
+            height: 150px;
+            background-color: #ff5722;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 15px;
+            font-size: 18px;
+
+            animation: moveRotateColor 3s infinite;
+        }
+
+        @keyframes moveRotateColor {
+            0% {
+                transform: translateX(0) rotate(0deg);
+                background-color: #ff5722;
+            }
+
+            50% {
+                transform: translateX(100px) rotate(180deg);
+                background-color: #4CAF50;
+            }
+
+            100% {
+                transform: translateX(0) rotate(360deg);
+                background-color: #2196F3;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="animated-box">
+        Animate Me
+    </div>
+
+</body>
+</html>
